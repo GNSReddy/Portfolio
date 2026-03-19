@@ -18,7 +18,7 @@ const ResumeSection = () => (
         
         <div className="glass-card p-4 rounded-2xl border border-white/10 relative backdrop-blur-xl shrink-0 group shadow-2xl z-20 hover:z-[999] transition-all">
           <div className="relative bg-[#0f1115] border border-white/5 rounded-xl shadow-inner group/img cursor-crosshair hover:z-[999]">
-            <img src={resumePreview} alt="Resume Preview" style={{ imageRendering: 'high-quality' }} className="w-full h-auto object-cover opacity-80 group-hover/img:opacity-100 transition-all duration-700 transform group-hover/img:scale-[1.25] origin-bottom rounded-xl group-hover/img:shadow-[0_0_80px_rgba(59,130,246,0.6)] relative z-[100]" loading="lazy" />
+            <img src={resumePreview} alt="Resume Preview" className="w-full h-auto object-cover opacity-80 group-hover/img:opacity-100 transition-all duration-700 transform group-hover/img:scale-[1.25] origin-bottom rounded-xl group-hover/img:shadow-[0_0_80px_rgba(59,130,246,0.6)] relative z-[100]" loading="lazy" decoding="async" />
           </div>
           
           <div className="mt-6 flex flex-col items-center relative z-10 px-2 pb-2">

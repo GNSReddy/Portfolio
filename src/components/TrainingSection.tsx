@@ -17,7 +17,7 @@ const TrainingSection = () => (
       <motion.div variants={slideInLeft} className="glass-card rounded-2xl overflow-hidden max-w-4xl mx-auto text-center relative z-20 hover:border-primary/30 transition-all group pointer-events-auto">
         <div className="relative">
           <div className="absolute inset-0 bg-gradient-to-t from-[#0f1115]/60 via-transparent to-transparent z-10" />
-          <img src={trainingDashboard} alt="Power BI Dashboard" className="w-full h-[280px] object-cover opacity-90 relative z-0" loading="lazy" />
+          <img src={trainingDashboard} alt="Power BI Dashboard" className="w-full h-[280px] object-cover opacity-90 relative z-0" loading="lazy" decoding="async" />
         </div>
         
         <div className="p-8 md:p-10 relative z-20 -mt-16 flex flex-col items-center bg-transparent backdrop-blur-md">

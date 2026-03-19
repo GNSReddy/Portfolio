@@ -31,7 +31,7 @@ const AchievementsSection = () => (
       <div className="grid sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
         {achievements.map(a => (
           <motion.div key={a.title} variants={fadeUp} className="glass-card rounded-xl overflow-hidden hover:border-primary/20 transition-colors group text-center">
-            <img src={a.image} alt={a.title} className="w-full h-48 object-cover" loading="lazy" />
+            <img src={a.image} alt={a.title} className="w-full h-48 object-cover" loading="lazy" decoding="async" />
             <div className="p-6">
               <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors mx-auto">
                 <a.icon size={24} className="text-accent" />

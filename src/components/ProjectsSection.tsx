@@ -221,7 +221,7 @@ const ProjectsSection = () => (
       <div className="grid md:grid-cols-2 gap-6 relative z-20">
         {projects.map(p => (
           <motion.div key={p.title} variants={fadeUp} className="glass-card rounded-xl overflow-hidden hover:border-primary/30 transition-all group text-center relative pointer-events-auto">
-            <img src={p.image} alt={p.title} className="w-full h-44 object-cover" loading="lazy" />
+            <img src={p.image} alt={p.title} className="w-full h-44 object-cover" loading="lazy" decoding="async" />
             <div className="p-6 flex flex-col items-center">
               <h3 className="font-semibold text-white leading-tight mb-2">{p.title}</h3>
               <p className="flex items-center justify-center gap-2 text-xs text-white/80 font-mono-code mb-3">

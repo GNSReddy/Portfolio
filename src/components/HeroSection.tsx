@@ -84,7 +84,7 @@ const HeroSection = () => {
             className="w-[220px] h-[220px] md:w-[320px] md:h-[320px] rounded-full p-[4px] bg-gradient-to-br from-[#c026d3] via-[#9333ea] to-transparent flex-shrink-0 shadow-[0_0_60px_-15px_rgba(192,38,211,0.5)] relative group"
           >
             <div className="w-full h-full rounded-full overflow-hidden bg-[#0f1115] border-[6px] border-[#0f1115] transition-transform duration-500 group-hover:scale-[0.98]">
-              <img src={profilePic} alt="Naga Srinivasa Reddy Gandra" className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" />
+              <img src={profilePic} alt="Naga Srinivasa Reddy Gandra" className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" fetchPriority="high" decoding="async" />
             </div>
             
             {/* Soft inner glow */}

@@ -1,20 +1,22 @@
-import { useEffect, useState } from "react";
-import { motion, useSpring, useTransform } from "framer-motion";
+import { useEffect } from "react";
+import { motion, useSpring, useTransform, useMotionValue } from "framer-motion";
 
 const AnimatedBackground = () => {
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+  const mouseX = useMotionValue(0);
+  const mouseY = useMotionValue(0);
 
   useEffect(() => {
     const handleMouseMove = (e: MouseEvent) => {
-      setMousePosition({ x: e.clientX, y: e.clientY });
+      mouseX.set(e.clientX);
+      mouseY.set(e.clientY);
     };
 
     window.addEventListener("mousemove", handleMouseMove);
     return () => window.removeEventListener("mousemove", handleMouseMove);
-  }, []);
+  }, [mouseX, mouseY]);
 
-  const smoothX = useSpring(mousePosition.x, { damping: 40, stiffness: 60 });
-  const smoothY = useSpring(mousePosition.y, { damping: 40, stiffness: 60 });
+  const smoothX = useSpring(mouseX, { damping: 40, stiffness: 60 });
+  const smoothY = useSpring(mouseY, { damping: 40, stiffness: 60 });
 
   // Generate Shooting Stars
   const generateMeteors = (count: number) => {
@@ -76,12 +78,12 @@ const AnimatedBackground = () => {
 
       {/* Shooting Stars Galaxy Effect */}
       <div className="absolute inset-0 z-[0] transform rotate-12">
-        {generateMeteors(25)}
+        {generateMeteors(12)}
       </div>
 
       {/* Floating Dust Particles */}
       <div className="absolute inset-0 overflow-hidden mix-blend-color-dodge z-[1]">
-        {Array.from({ length: 40 }).map((_, i) => (
+        {Array.from({ length: 15 }).map((_, i) => (
           <motion.div
             key={`dust-${i}`}
             className="absolute rounded-full bg-white opacity-30 filter blur-[1.5px]"

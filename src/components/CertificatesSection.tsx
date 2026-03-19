@@ -84,7 +84,7 @@ const CertificatesSection = () => (
               {/* Front Face: totally non-interactive visually */}
               <div className="absolute inset-0 backface-hidden glass-card overflow-hidden flex flex-col justify-between p-6 shadow-2xl transition-colors group-hover:border-primary/20 pointer-events-none">
                 <div className="flex-1 w-full flex items-center justify-center">
-                  <img src={c.image} alt={c.title} className="max-h-full max-w-full object-contain rounded-lg shadow-lg border border-white/5" loading="lazy" />
+                  <img src={c.image} alt={c.title} className="max-h-full max-w-full object-contain rounded-lg shadow-lg border border-white/5" loading="lazy" decoding="async" />
                 </div>
                 <div className="mt-4 text-center">
                   <h3 className="font-semibold text-white mb-1 text-sm leading-tight line-clamp-2">{c.title}</h3>
