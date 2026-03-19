@@ -1,0 +1,78 @@
+Naga Srinivasa Reddy Gandra 
+LinkedIn: https://www.linkedin.com/in/gnsr/                                                     Email:gandranagasrinivasareddy@gmail.com 
+GitHub: https://github.com/GNSReddy                                                                                                    Mobile: 7285962319 
+SKILLS 
+• Languages: 
+   Python, SQL 
+• Web Technologies:     HTML,  CSS, Flask 
+• Tools/Platforms: 
+   Excel, Power BI, Git, Maven 
+• Soft Skills: 
+   Analytical Thinking, Leadership, Adaptability 
+PROJECTS 
+• MyBookingSpot – Travel Booking Platform: (Git link)                                                                       Feb’26 –  Mar’26           
+o 
+Designed a web-based travel booking platform enabling users to search and reserve bus, train, flight tickets, and 
+hotel rooms through an interactive interface with route selection, seat booking, and travel date validation 
+o 
+Implemented backend functionality using Flask routes, session management, and MySQL queries to support user 
+authentication, route filtering, seat allocation, hotel booking, booking history, and cancellation features 
+o 
+Delivered a complete reservation system featuring seat-level booking, price filtering, sorting options, passenger-
+based fare calculation, and OTP-based authentication to simulate real-world travel booking workflows 
+Tech: Python, Flask, HTML, CSS, MySQL 
+• Web-Based ATM Management System: (Git link)                                                                                Jan’26 – Feb’26 
+o 
+Engineered a web-based ATM application to simulate banking operations including secure login, balance inquiry, 
+deposits, withdrawals, fund transfers, PIN updates, and transaction history through a web interface 
+o 
+Developed server-side functionality using Flask routes and request handling to manage account validation, 
+transaction processing, balance updates, and session-based user interactions 
+o 
+Showcased backend development concepts such as routing, form handling, financial transaction logic, 
+and secure authentication workflows by building a functional ATM simulation with multiple user actions 
+Tech: Python, Flask, HTML 
+• QuickBus Ticket Management System (DevOps Project): (Git link)                                                  Nov’25 – Dec’25 
+o 
+Architected a Maven-based Java application for bus ticket management supporting booking, cancellation, admin 
+control, and ticket summary features, ensuring handling of passenger and travel details within the system 
+o 
+Applied DevOps practices including Git branching, version tagging, automated builds, unit testing with JUnit, and 
+JAR packaging to maintain version control, improve collaboration, and reliable software development workflows 
+o 
+Established a structured project management, consistent build processes, and reproducible deployments across 
+development environments and Maven lifecycle commands to compile, test, and generate deployable artifacts 
+Tech: Java, Maven, Git, JUnit 
+TRAINING 
+• Summer Training – From Data to Decisions: A Hands-On Approach to Data Science: (Git link)     Jun’25 – Jul’25           
+o 
+Undertook an intensive hands-on training focused on end-to-end data science workflows including data cleaning, 
+data preprocessing, visualization, statistical analysis, and predictive modelling using real-world datasets 
+o 
+Gained practical experience working with MySQL, Excel, Power BI, and Python libraries (NumPy, Pandas, 
+Matplotlib, Seaborn, Scikit-Learn) to perform exploratory data analysis, feature engineering, and model building 
+o 
+Constructed a complete data science project applying all learned concepts including data preprocessing, 
+visualization, and predictive analysis, and earned a certificate upon successful completion of the training program            
+CERTIFICATES 
+• Cloud Computing – NPTEL (link)                                                                                                                            Apr’25 
+• Legacy Responsive Web Design (v8) – freeCodeCamp (link)                                                                               Nov’23 
+ACHIEVEMENTS 
+• Solved 50+ Problems on LeetCode: 
+Among global participants, demonstrating strong problem-solving skills 
+• Participated in Binary Blitz Hackathon: 
+ 
+Among student participants, developing a website under time constraints 
+EDUCATION    
+• 
+Phagwara, Punjab 
+      Bachelor of Technology - Computer Science and Engineering; CGPA: 7.12                 Aug’2023 - Present 
+• Sri Srinivasa Gravity Junior College 
+         Kanuru, Vijayawada 
+      Intermediate; Percentage: 94.50% 
+    Jun’2021 – Mar’2023 
+• Geethanjali High School 
+      Reddygudem, NTR 
+      Matriculation; Percentage: 99.83% 
+       Apr’2020 – Jun’2021 
+ 
